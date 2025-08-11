@@ -1,7 +1,5 @@
 from selenium import webdriver
 from selenium.common import NoSuchElementException
-#from selenium.webdriver import Keys
-#from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
 import time
 options = Options()
@@ -14,7 +12,6 @@ try:
     close_button.click()
 except NoSuchElementException:
     print("No login popup")
-
 search_box = driver.find_element("xpath", "//input[@type='text']")
 search_box.send_keys("one plus mobile")
 dropdown_options = driver.find_elements("xpath", "//form[contains(@class,'header-form-search')]")
